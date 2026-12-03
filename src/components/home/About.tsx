@@ -3,11 +3,13 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import Image from 'next/image';
+import { WaterBackground } from './WaterBackground';
 
 export function About() {
     return (
-        <section id="about" className="py-32 relative overflow-hidden bg-white text-black">
-            <div className="container mx-auto px-6">
+        <section id="about" className="py-32 relative isolate overflow-hidden bg-white text-black">
+            <WaterBackground />
+            <div className="container mx-auto px-6 relative z-10">
                 <div className="flex flex-col md:flex-row gap-16 items-center">
                     <div className="w-full md:w-1/2">
                         <motion.div

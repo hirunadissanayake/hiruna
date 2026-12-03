@@ -3,6 +3,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Github, ArrowRight } from 'lucide-react';
+import styles from './Work.module.css';
 
 const projects = [
     {
@@ -60,7 +61,7 @@ export function Work() {
                     >
                         <span className="text-accent uppercase tracking-[0.4em] text-[10px] md:text-xs mb-4 block font-black">Archive /// 2024-2025</span>
                         <h2 className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-display font-black tracking-tighter uppercase leading-[0.8]">
-                            Selected <br /> <span className="text-outline text-transparent">Artifacts</span>
+                            Selected <br /> <span className={`${styles.textOutline} text-transparent`}>Artifacts</span>
                         </h2>
                     </motion.div>
 
@@ -154,15 +155,6 @@ export function Work() {
                     </a>
                 </motion.div>
             </div>
-
-            <style jsx>{`
-        .text-outline {
-          -webkit-text-stroke: 1px rgba(255,255,255,0.3);
-        }
-        .group:hover .text-outline {
-          -webkit-text-stroke: 1px rgba(255,100,100,0.5); /* Subtle accent glow */
-        }
-      `}</style>
         </section>
     );
 }

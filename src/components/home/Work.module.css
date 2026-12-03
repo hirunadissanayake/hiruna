@@ -1,0 +1,7 @@
+.textOutline {
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+}
+
+:global(.group):hover .textOutline {
+    -webkit-text-stroke: 1px rgba(255, 100, 100, 0.5);
+}
