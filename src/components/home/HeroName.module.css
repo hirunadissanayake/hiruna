@@ -1,0 +1,41 @@
+.heading {
+    perspective: 1000px;
+}
+
+.name {
+    position: relative;
+    display: block;
+    transform-style: preserve-3d;
+}
+
+.line {
+    display: block;
+    white-space: nowrap;
+}
+
+.letter {
+    position: relative;
+    display: inline-block;
+    transform: translate3d(var(--letter-x, 0px), var(--letter-y, 0px), 0)
+        rotate(var(--letter-rotate, 0deg)) scale(var(--letter-scale, 1));
+    transition: transform 650ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.heading[data-active='true'] .letter {
+    will-change: transform;
+    transition-duration: 180ms;
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .heading {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+    .name,
+    .letter {
+        transform: none !important;
+        transition: none;
+    }
+}

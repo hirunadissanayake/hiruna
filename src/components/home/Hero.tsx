@@ -3,6 +3,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import Image from 'next/image';
+import { HeroName } from './HeroName';
 
 export function Hero() {
     return (
@@ -27,14 +28,7 @@ export function Hero() {
                         </span>
                     </motion.div>
 
-                    <motion.h1
-                        initial={{ opacity: 0, scale: 0.95 }}
-                        animate={{ opacity: 1, scale: 1 }}
-                        transition={{ duration: 1, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
-                        className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-display font-black leading-[0.85] tracking-tighter mb-8"
-                    >
-                        HIRUNA <br /> DISSANAYAKE
-                    </motion.h1>
+                    <HeroName />
 
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
