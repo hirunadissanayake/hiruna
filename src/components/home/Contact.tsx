@@ -3,6 +3,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Mail, Github, Linkedin, Instagram, Facebook, ArrowUpRight } from 'lucide-react';
+import { WaterBackground } from './WaterBackground';
 
 const socialLinks = [
     { name: 'Gmail', icon: <Mail />, href: 'mailto:hirunasankalpa@gmail.com' },
@@ -14,8 +15,9 @@ const socialLinks = [
 
 export function Contact() {
     return (
-        <section id="contact" className="py-32 bg-white text-black">
-            <div className="container mx-auto px-6">
+        <section id="contact" className="py-32 relative isolate overflow-hidden bg-white text-black">
+            <WaterBackground />
+            <div className="container mx-auto px-6 relative z-10">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-20">
                     <div className="space-y-12">
                         <motion.div
